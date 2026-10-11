@@ -24,7 +24,6 @@ DOCX files are converted to PDF locally with LibreOffice before being sent to Do
 
 ## Existing Neon project setup
 
-
 Keep the existing [`neon.ts`](./neon.ts) configuration (`auth: true`). Do not create another Neon project. Obtain the values for the same project branch from your existing Neon environment:
 
 ```dotenv
