@@ -22,7 +22,6 @@ All five Azure AI services are required and their endpoint/key configuration is 
 
 DOCX files are converted to PDF locally with LibreOffice before being sent to Document Intelligence in F0-compliant page batches. TXT extraction is local because Document Intelligence does not accept plain text as a document input; Language, Content Safety, embeddings, and Search still run in the processing pipeline. All contract content sent to Azure is subject to the configured Azure resources' data processing terms. Ollama embeddings must be available locally; Ollama reasoning is optional.
 
-
 ## Existing Neon project setup
 
 Keep the existing [`neon.ts`](./neon.ts) configuration (`auth: true`). Do not create another Neon project. Obtain the values for the same project branch from your existing Neon environment:
